@@ -1,0 +1,92 @@
+{
+ "control_sin_contacto": {
+  "externos": {
+   "chasis": [],
+   "rueda_izq": [],
+   "rueda_der": []
+  },
+  "mensajes_externos": {
+   "chasis": 0,
+   "rueda_izq": 0,
+   "rueda_der": 0
+  },
+  "esperado": {
+   "chasis": [],
+   "rueda_izq": [],
+   "rueda_der": []
+  },
+  "ok": true
+ },
+ "rueda_izq": {
+  "externos": {
+   "chasis": [],
+   "rueda_izq": [
+    "obs_c3"
+   ],
+   "rueda_der": []
+  },
+  "mensajes_externos": {
+   "chasis": 0,
+   "rueda_izq": 1799,
+   "rueda_der": 0
+  },
+  "esperado": {
+   "chasis": [],
+   "rueda_izq": [
+    "obs_c3"
+   ],
+   "rueda_der": []
+  },
+  "ok": true
+ },
+ "rueda_der": {
+  "externos": {
+   "chasis": [],
+   "rueda_izq": [],
+   "rueda_der": [
+    "obs_c3"
+   ]
+  },
+  "mensajes_externos": {
+   "chasis": 0,
+   "rueda_izq": 0,
+   "rueda_der": 1805
+  },
+  "esperado": {
+   "chasis": [],
+   "rueda_izq": [],
+   "rueda_der": [
+    "obs_c3"
+   ]
+  },
+  "ok": true
+ },
+ "chasis_pared": {
+  "externos": {
+   "chasis": [
+    "pared_e"
+   ],
+   "rueda_izq": [],
+   "rueda_der": []
+  },
+  "mensajes_externos": {
+   "chasis": 1117,
+   "rueda_izq": 0,
+   "rueda_der": 0
+  },
+  "esperado": {
+   "chasis": [
+    "pared_e"
+   ],
+   "rueda_izq": [],
+   "rueda_der": []
+  },
+  "ok": true
+ },
+ "mensajes_totales_incluido_suelo": {
+  "chasis": 1117,
+  "rueda_izq": 14929,
+  "rueda_der": 14903
+ },
+ "todos_ok": true
+}

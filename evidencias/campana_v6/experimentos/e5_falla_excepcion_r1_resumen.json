@@ -1,0 +1,51 @@
+{
+ "escenario": 5,
+ "nombre": "falla_excepcion",
+ "rep": 1,
+ "falla": "excepcion",
+ "resultado": "detenido",
+ "duracion_s": 9.965,
+ "duracion_wall_s": 10.001,
+ "rtf": 0.9964,
+ "longitud_m": 1.55,
+ "dist_centro_superficie_min_m": 1.0293,
+ "separacion_contorno_min_m": 0.8783,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 33.943000000000005,
+   "t_wall": 1793506272.9446368,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -1.9205717826299646,
+    0.022330641427336123,
+    -0.01297418257411316
+   ],
+   "obstaculos": {},
+   "falla": "excepcion"
+  },
+  {
+   "evento": "falla",
+   "tipo": "excepcion",
+   "t_sim": 39.929,
+   "t_wall": 1793506278.9458172,
+   "robot": [
+    -0.39249691789403873,
+    0.0325539348688588,
+    0.026893837816308146
+   ],
+   "v_odom": 0.2522453961649892
+  },
+  {
+   "evento": "fin",
+   "t_sim": 43.908,
+   "t_wall": 1793506282.9455876,
+   "resultado": "detenido"
+  }
+ ]
+}

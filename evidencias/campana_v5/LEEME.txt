@@ -1,0 +1,4 @@
+Campaña v5 (31/10/2026): referencia histórica revisada en la auditoría de la ronda 2.
+Nodo sin control de frescura de datos: tras un bloqueo de 3 s el ciclo publicaba un comando calculado con el barrido
+y la pose previos al bloqueo (hallazgo 01 de la ronda 2). "Robot quieto" solo exigía |v| < 0,01 m/s (hallazgo 03).
+Reemplazada por evidencias/campana_v6/, generada con el código de esta entrega. No se usa en el informe salvo como historial.

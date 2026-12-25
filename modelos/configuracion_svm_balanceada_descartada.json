@@ -1,0 +1,8 @@
+{
+  "nota": "Primera configuración del SVM, descartada. Submuestra balanceada (1500 filas por clase) + class_weight=balanced. Mismos episodios de Test. Resultado copiado de la salida del trabajo del 31/10/2026; el código vigente usa la submuestra estratificada natural.",
+  "mejores_hiperparametros": {"svm__C": 10, "svm__gamma": 0.03, "svm__kernel": "rbf"},
+  "test": {"accuracy": 0.811, "precision_macro": 0.564, "recall_macro": 0.862, "f1_macro": 0.647,
+           "precision": {"libre": 0.989, "obstaculo_frontal": 0.437, "obstaculo_izq": 0.464, "obstaculo_der": 0.365},
+           "recall": {"libre": 0.798, "obstaculo_frontal": 0.842, "obstaculo_izq": 0.873, "obstaculo_der": 0.935},
+           "matriz_confusion_filas_real": [[6550, 318, 606, 731], [39, 294, 4, 12], [26, 44, 534, 8], [5, 17, 8, 432]]}
+}

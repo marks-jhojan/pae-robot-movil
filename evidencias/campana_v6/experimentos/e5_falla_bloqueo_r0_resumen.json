@@ -1,0 +1,51 @@
+{
+ "escenario": 5,
+ "nombre": "falla_bloqueo",
+ "rep": 0,
+ "falla": "bloqueo",
+ "resultado": "meta",
+ "duracion_s": 20.335,
+ "duracion_wall_s": 20.361,
+ "rtf": 0.9987,
+ "longitud_m": 3.823,
+ "dist_centro_superficie_min_m": 0.9606,
+ "separacion_contorno_min_m": 0.8087,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 15.595,
+   "t_wall": 1793506335.0472512,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -1.989321097110967,
+    0.05663647813389365,
+    0.023257151855581595
+   ],
+   "obstaculos": {},
+   "falla": "bloqueo"
+  },
+  {
+   "evento": "falla",
+   "tipo": "bloqueo",
+   "t_sim": 21.588,
+   "t_wall": 1793506341.047609,
+   "robot": [
+    -0.4594858103946245,
+    0.05750086280481927,
+    0.015168786268497342
+   ],
+   "v_odom": 0.2541604637389549
+  },
+  {
+   "evento": "fin",
+   "t_sim": 35.93,
+   "t_wall": 1793506355.408275,
+   "resultado": "meta"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "escenario": 5,
+ "nombre": "falla_reloj_congelado",
+ "rep": 0,
+ "falla": "reloj_congelado",
+ "resultado": "meta",
+ "duracion_s": 20.608,
+ "duracion_wall_s": 20.941,
+ "rtf": 0.9841,
+ "longitud_m": 3.823,
+ "dist_centro_superficie_min_m": 0.9606,
+ "separacion_contorno_min_m": 0.8087,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 15.387,
+   "t_wall": 1793564200.9115937,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -1.989321097110967,
+    0.05663647813389365,
+    0.023257151855581595
+   ],
+   "obstaculos": {},
+   "falla": "reloj_congelado"
+  },
+  {
+   "evento": "falla",
+   "tipo": "reloj_congelado",
+   "t_sim": 21.302,
+   "t_wall": 1793564206.9130816,
+   "robot": [
+    -0.5001043991444063,
+    0.05677292182958831,
+    0.017835665842269595
+   ],
+   "v_odom": 0.2542414333982495,
+   "t_wall_fin_congelado": 1793564209.9130816
+  },
+  {
+   "evento": "fin",
+   "t_sim": 35.995000000000005,
+   "t_wall": 1793564221.8525312,
+   "resultado": "meta"
+  }
+ ]
+}

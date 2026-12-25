@@ -1,0 +1,57 @@
+{
+ "ciclos": 4997,
+ "emparejamiento": "muestra de verdad m\u00e1s cercana en tiempo simulado (verdad a 50 Hz)",
+ "accuracy": 0.9159495697418452,
+ "precision_por_clase": {
+  "libre": 0.9508,
+  "obstaculo_frontal": 0.6207,
+  "obstaculo_izq": 0.9231,
+  "obstaculo_der": 0.598
+ },
+ "recall_por_clase": {
+  "libre": 0.956,
+  "obstaculo_frontal": 0.2903,
+  "obstaculo_izq": 0.7883,
+  "obstaculo_der": 0.7825
+ },
+ "precision_macro": 0.7731446832754031,
+ "matriz_confusion_filas_real": [
+  [
+   4174,
+   23,
+   7,
+   162
+  ],
+  [
+   130,
+   54,
+   2,
+   0
+  ],
+  [
+   29,
+   0,
+   108,
+   0
+  ],
+  [
+   57,
+   10,
+   0,
+   241
+  ]
+ ],
+ "etiquetas": [
+  "libre",
+  "obstaculo_frontal",
+  "obstaculo_izq",
+  "obstaculo_der"
+ ],
+ "latencia_global_ms": {
+  "n": 4997,
+  "media": 3.1305989593756256,
+  "p50": 3.068,
+  "p95": 4.017,
+  "max": 9.36
+ }
+}

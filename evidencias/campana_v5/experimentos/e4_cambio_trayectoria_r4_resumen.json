@@ -1,0 +1,58 @@
+{
+ "escenario": 4,
+ "nombre": "cambio_trayectoria",
+ "rep": 4,
+ "falla": null,
+ "resultado": "meta",
+ "duracion_s": 29.936,
+ "duracion_wall_s": 33.93,
+ "rtf": 0.8823,
+ "longitud_m": 5.565,
+ "dist_centro_superficie_min_m": 0.2166,
+ "separacion_contorno_min_m": 0.1157,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 15.716000000000001,
+   "t_wall": 1793495851.470259,
+   "meta": [
+    2.0,
+    -1.5
+   ],
+   "inicio": [
+    -2.0315353002427683,
+    -1.5076188082775845,
+    -0.03130246904578298
+   ],
+   "obstaculos": {
+    "obs_c0": [
+     0.009059605774333429,
+     0.585252484311813
+    ]
+   },
+   "falla": null
+  },
+  {
+   "evento": "cambio_meta",
+   "t_sim": 22.721,
+   "t_wall": 1793495858.511484,
+   "meta": [
+    0.5,
+    2.2
+   ],
+   "robot": [
+    -0.24679994171637246,
+    -1.5589426087512084,
+    -0.026802891743591694
+   ]
+  },
+  {
+   "evento": "fin",
+   "t_sim": 45.652,
+   "t_wall": 1793495885.3998568,
+   "resultado": "meta"
+  }
+ ]
+}

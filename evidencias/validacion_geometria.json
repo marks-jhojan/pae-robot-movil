@@ -1,0 +1,659 @@
+{
+ "significado_negativo": "penetraci\u00f3n de la uni\u00f3n chasis + ruedas: norma de la traslaci\u00f3n m\u00ednima del robot que deja de solapar ese objeto (cada objeto por separado)",
+ "casos": [
+  {
+   "caso": "separacion frente cilindro",
+   "obtenido_m": 0.08,
+   "esperado_m": 0.08,
+   "ok": true
+  },
+  {
+   "caso": "contacto frente cilindro",
+   "obtenido_m": 0.0,
+   "esperado_m": 0.0,
+   "ok": true
+  },
+  {
+   "caso": "solape 2 cm frente cilindro",
+   "obtenido_m": -0.02,
+   "esperado_m": -0.02,
+   "ok": true
+  },
+  {
+   "caso": "separacion rueda izq cilindro",
+   "obtenido_m": 0.05,
+   "esperado_m": 0.05,
+   "ok": true
+  },
+  {
+   "caso": "robot girado 90\u00b0: rueda der frente a +x",
+   "obtenido_m": 0.05,
+   "esperado_m": 0.05,
+   "ok": true
+  },
+  {
+   "caso": "separacion esquina trasera cilindro",
+   "obtenido_m": 0.1,
+   "esperado_m": 0.1,
+   "ok": true
+  },
+  {
+   "caso": "separacion frente caja",
+   "obtenido_m": 0.05,
+   "esperado_m": 0.05,
+   "ok": true
+  },
+  {
+   "caso": "contacto frente caja",
+   "obtenido_m": 0.0,
+   "esperado_m": 0.0,
+   "ok": true
+  },
+  {
+   "caso": "solape 3 cm frente caja",
+   "obtenido_m": -0.03,
+   "esperado_m": -0.03,
+   "ok": true
+  },
+  {
+   "caso": "caja con robot girado 45\u00b0",
+   "obtenido_m": 0.743933983,
+   "esperado_m": 0.7439339828220178,
+   "ok": true
+  },
+  {
+   "caso": "separacion pared este",
+   "obtenido_m": 0.08,
+   "esperado_m": 0.08,
+   "ok": true
+  },
+  {
+   "caso": "solape pared este",
+   "obtenido_m": -0.02,
+   "esperado_m": -0.02,
+   "ok": true
+  },
+  {
+   "caso": "contencion: cuadrado 0,2 m dentro de cuadrado 1 m",
+   "obtenido_m": -0.6,
+   "esperado_m": -0.6,
+   "ok": true
+  },
+  {
+   "caso": "contencion: cuadrado 1 m alrededor de cuadrado 0,2 m",
+   "obtenido_m": -0.6,
+   "esperado_m": -0.6,
+   "ok": true
+  },
+  {
+   "caso": "contencion: robot en el origen dentro de la caja obs_b0",
+   "obtenido_m": -0.22,
+   "esperado_m": -0.22,
+   "ok": true
+  },
+  {
+   "caso": "contencion: robot dentro del cilindro obs_c2",
+   "obtenido_m": -0.27,
+   "esperado_m": -0.27,
+   "ok": true
+  }
+ ],
+ "union_chasis_ruedas": {
+  "casos": [
+   {
+    "x": -0.1857,
+    "y": -0.0004,
+    "yaw": 0.6377,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.068156,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2357,
+    "y": -0.176,
+    "yaw": 2.6905,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.019228,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2148,
+    "y": -0.1851,
+    "yaw": 2.8169,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.026054,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0609,
+    "y": -0.0655,
+    "yaw": 0.0716,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.186743,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0814,
+    "y": -0.1123,
+    "yaw": -2.2747,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.160799,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.144,
+    "y": 0.0852,
+    "yaw": 0.0778,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.159884,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1584,
+    "y": 0.0245,
+    "yaw": 3.0217,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.0707,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1477,
+    "y": 0.0269,
+    "yaw": -0.1029,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.080101,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.0734,
+    "y": 0.0458,
+    "yaw": -1.6632,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.179439,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1511,
+    "y": 0.1837,
+    "yaw": -2.3326,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.044878,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.0165,
+    "y": -0.1114,
+    "yaw": -2.6194,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.232732,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.198,
+    "y": -0.035,
+    "yaw": -2.2136,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.108022,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0867,
+    "y": -0.1489,
+    "yaw": 2.5223,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.156884,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1414,
+    "y": -0.2335,
+    "yaw": -1.8801,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.133772,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.0771,
+    "y": -0.0155,
+    "yaw": 2.5518,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.289872,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0987,
+    "y": -0.0803,
+    "yaw": -3.0355,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.179394,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1701,
+    "y": 0.2482,
+    "yaw": -0.2531,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.05736,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0955,
+    "y": -0.2227,
+    "yaw": -2.9276,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.082485,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1729,
+    "y": 0.0439,
+    "yaw": -1.2019,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.15576,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.0913,
+    "y": -0.2054,
+    "yaw": -2.0567,
+    "objeto": "obs_b1",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.164617,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1864,
+    "y": 0.1196,
+    "yaw": -1.9123,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.083298,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.219,
+    "y": 0.0492,
+    "yaw": 2.4866,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.14442,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2365,
+    "y": 0.1526,
+    "yaw": -1.9467,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.022835,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2035,
+    "y": -0.241,
+    "yaw": -1.3008,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.017377,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1136,
+    "y": -0.0034,
+    "yaw": 2.2175,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.191717,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1414,
+    "y": -0.0924,
+    "yaw": -1.5196,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.13911,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.032,
+    "y": -0.0928,
+    "yaw": 1.5489,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.17648,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.1275,
+    "y": 0.1726,
+    "yaw": 1.5193,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.141647,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0229,
+    "y": 0.0807,
+    "yaw": 1.2081,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.266391,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1405,
+    "y": 0.2138,
+    "yaw": -2.2008,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.014492,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0631,
+    "y": -0.1782,
+    "yaw": -0.3573,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.055123,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1431,
+    "y": 0.1973,
+    "yaw": 1.6288,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.036181,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2323,
+    "y": -0.0703,
+    "yaw": -2.1171,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.032454,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0682,
+    "y": -0.1701,
+    "yaw": -0.0109,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.042285,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2107,
+    "y": 0.0555,
+    "yaw": -1.686,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.004352,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0685,
+    "y": -0.0876,
+    "yaw": 0.9013,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.111932,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.074,
+    "y": -0.1847,
+    "yaw": -1.1611,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.05859,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.0524,
+    "y": 0.2063,
+    "yaw": -2.4149,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.011,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": -0.2069,
+    "y": 0.0308,
+    "yaw": 2.9116,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.06152,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.1532,
+    "y": 0.0917,
+    "yaw": -2.2373,
+    "objeto": "obs_c3",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.023223,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "yaw": 0.0,
+    "objeto": "obs_b0",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.22,
+    "factible": true,
+    "minima_muestreada": true
+   },
+   {
+    "x": 0.0,
+    "y": 0.0,
+    "yaw": 0.0,
+    "objeto": "obs_c2",
+    "pos": [
+     0.0,
+     0.0
+    ],
+    "penetracion_m": 0.27,
+    "factible": true,
+    "minima_muestreada": true
+   }
+  ],
+  "todos_ok": true
+ },
+ "todos_ok": true,
+ "contraste_muestreada": {
+  "muestras": 8760,
+  "dif_max_mm": 0.0015607082895219282,
+  "dif_media_mm": -9.580507235593356e-06,
+  "nota": "diferencia = anal\u00edtica - muestreada (paso 1 mm), sobre 1 de cada 5 muestras de verdad"
+ }
+}

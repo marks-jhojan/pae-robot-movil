@@ -1,0 +1,55 @@
+{
+ "escenario": 3,
+ "nombre": "obstaculo_aparece",
+ "rep": 1,
+ "falla": null,
+ "resultado": "meta",
+ "duracion_s": 29.691,
+ "duracion_wall_s": 29.782,
+ "rtf": 0.9969,
+ "longitud_m": 4.237,
+ "dist_centro_superficie_min_m": 0.1822,
+ "separacion_contorno_min_m": 0.0796,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 51.835,
+   "t_wall": 1793495691.0406508,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -2.0158814941630774,
+    -0.04795425779558332,
+    -0.024379621467167087
+   ],
+   "obstaculos": {},
+   "falla": null
+  },
+  {
+   "evento": "aparece_obstaculo",
+   "t_sim_antes": 57.43300000000001,
+   "t_sim": 57.43600000000001,
+   "t_wall_antes": 1793495696.6629362,
+   "t_wall": 1793495696.665564,
+   "pos": [
+    -0.04688953449462463,
+    0.0033553875611656153
+   ],
+   "robot": [
+    -0.596149549817329,
+    -0.025165404287984267,
+    0.05187925384536389
+   ]
+  },
+  {
+   "evento": "fin",
+   "t_sim": 81.52600000000001,
+   "t_wall": 1793495720.8225267,
+   "resultado": "meta"
+  }
+ ]
+}

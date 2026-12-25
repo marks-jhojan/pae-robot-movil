@@ -1,0 +1,68 @@
+{
+ "escenario": 5,
+ "nombre": "falla_bloqueo_obstaculo",
+ "rep": 0,
+ "falla": "bloqueo_obstaculo",
+ "resultado": "meta",
+ "duracion_s": 29.458,
+ "duracion_wall_s": 29.528,
+ "rtf": 0.9976,
+ "longitud_m": 4.166,
+ "dist_centro_superficie_min_m": 0.1744,
+ "separacion_contorno_min_m": 0.0718,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 15.846000000000002,
+   "t_wall": 1793506445.601026,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -1.989321097110967,
+    0.05663647813389365,
+    0.023257151855581595
+   ],
+   "obstaculos": {},
+   "falla": "bloqueo_obstaculo"
+  },
+  {
+   "evento": "falla",
+   "tipo": "bloqueo_obstaculo",
+   "t_sim": 21.834,
+   "t_wall": 1793506451.602282,
+   "robot": [
+    -0.46471523935721315,
+    0.05737854906974646,
+    0.015613652627105182
+   ],
+   "v_odom": 0.2533785769582635
+  },
+  {
+   "evento": "aparece_obstaculo",
+   "t_sim_antes": 22.832,
+   "t_sim": 22.835,
+   "t_wall_antes": 1793506452.6017275,
+   "t_wall": 1793506452.6041129,
+   "pos": [
+    0.21333600845011613,
+    0.06289563664798867
+   ],
+   "robot": [
+    -0.3366501417013754,
+    0.05899247875455872,
+    0.0070967102841316245
+   ],
+   "durante_bloqueo": true
+  },
+  {
+   "evento": "fin",
+   "t_sim": 45.304,
+   "t_wall": 1793506475.1293259,
+   "resultado": "meta"
+  }
+ ]
+}

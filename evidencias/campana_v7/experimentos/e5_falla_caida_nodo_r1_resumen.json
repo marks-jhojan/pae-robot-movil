@@ -1,0 +1,52 @@
+{
+ "escenario": 5,
+ "nombre": "falla_caida_nodo",
+ "rep": 1,
+ "falla": "caida_nodo",
+ "resultado": "detenido",
+ "duracion_s": 9.725,
+ "duracion_wall_s": 10.001,
+ "rtf": 0.9724,
+ "longitud_m": 1.625,
+ "dist_centro_superficie_min_m": 1.0293,
+ "separacion_contorno_min_m": 0.8783,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 33.052,
+   "t_wall": 1793564995.213342,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -1.9205717826299646,
+    0.022330641427336123,
+    -0.01297418257411316
+   ],
+   "obstaculos": {},
+   "falla": "caida_nodo"
+  },
+  {
+   "evento": "falla",
+   "tipo": "caida_nodo",
+   "t_sim": 38.979,
+   "t_wall": 1793565001.2140977,
+   "robot": [
+    -0.41294220450905994,
+    0.03213494575836896,
+    0.027167213634398453
+   ],
+   "v_odom": 0.25259395866147716,
+   "pid_terminado": 19016
+  },
+  {
+   "evento": "fin",
+   "t_sim": 42.777,
+   "t_wall": 1793565005.2144294,
+   "resultado": "detenido"
+  }
+ ]
+}

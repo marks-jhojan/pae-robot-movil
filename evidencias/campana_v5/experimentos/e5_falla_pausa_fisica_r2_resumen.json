@@ -1,0 +1,54 @@
+{
+ "escenario": 5,
+ "nombre": "falla_pausa_fisica",
+ "rep": 2,
+ "falla": "pausa_fisica",
+ "resultado": "meta",
+ "duracion_s": 17.912,
+ "duracion_wall_s": 21.227,
+ "rtf": 0.8438,
+ "longitud_m": 3.89,
+ "dist_centro_superficie_min_m": 0.8922,
+ "separacion_contorno_min_m": 0.7384,
+ "contactos_fisicos": 0,
+ "contactos_objetos": [],
+ "eventos": [
+  {
+   "evento": "inicio",
+   "t_sim": 57.12500000000001,
+   "t_wall": 1793496001.0564454,
+   "meta": [
+    2.0,
+    0.0
+   ],
+   "inicio": [
+    -2.057664852730571,
+    -0.019523424344492092,
+    0.050376769897559806
+   ],
+   "obstaculos": {},
+   "falla": "pausa_fisica"
+  },
+  {
+   "evento": "falla",
+   "tipo": "pausa_fisica",
+   "t_sim": 62.98800000000001,
+   "t_wall": 1793496007.0571496,
+   "robot": [
+    -0.5565266024046632,
+    0.005876394175889803,
+    0.04210935001865486
+   ],
+   "v_odom": 0.2541991832268551,
+   "pausa_ok": true,
+   "t_wall_reanuda": 1793496010.0654345,
+   "unpause_ok": true
+  },
+  {
+   "evento": "fin",
+   "t_sim": 75.037,
+   "t_wall": 1793496022.2835665,
+   "resultado": "meta"
+  }
+ ]
+}

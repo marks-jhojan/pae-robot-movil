@@ -1,0 +1,210 @@
+{
+ "constantes": {
+  "RELOJ_MAX_S": 0.1,
+  "EDAD_MIN_MS": -20.0,
+  "EDAD_MAX_SCAN_MS": 250.0,
+  "EDAD_MAX_ODOM_MS": 60.0,
+  "CICLO_MAX_S": 0.2
+ },
+ "casos_dirigidos": [
+  {
+   "caso": "auditoria: referencia 90 s, datos 100 s",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_INCOHERENTE",
+   "edad_scan_ms": -10000.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "control sano: datos de 20 ms",
+   "v": 0.2,
+   "w": 0.0,
+   "estado": "SEGUIR_REGRESION",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "asincronía normal: edad -4 ms (mínimo de v6)",
+   "v": 0.2,
+   "w": 0.0,
+   "estado": "SEGUIR_REGRESION",
+   "edad_scan_ms": -4.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "límite: edad -20 ms (admitida)",
+   "v": 0.2,
+   "w": 0.0,
+   "estado": "SEGUIR_REGRESION",
+   "edad_scan_ms": -20.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "edad -21 ms",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_INCOHERENTE",
+   "edad_scan_ms": -21.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "lector detenido: referencia de hace 150 ms",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_VENCIDO",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 150.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "lector detenido: referencia de hace 101 ms",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_VENCIDO",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 101.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "lector vivo: referencia de hace 99 ms",
+   "v": 0.2,
+   "w": 0.0,
+   "estado": "SEGUIR_REGRESION",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 99.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "edad de la referencia NaN",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_VENCIDO",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": NaN,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "sin /clock todavía",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "SIN_RELOJ",
+   "edad_scan_ms": Infinity,
+   "edad_reloj_ms": Infinity,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "barrido de 300 ms",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "DATOS_VENCIDOS",
+   "edad_scan_ms": 300.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": null,
+   "ok": true
+  },
+  {
+   "caso": "se detiene entre el inicio y la publicación",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_VENCIDO_AL_PUBLICAR",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": [
+    0.2,
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "caso": "se vuelve incoherente antes de publicar",
+   "v": 0.0,
+   "w": 0.0,
+   "estado": "RELOJ_INCOHERENTE_AL_PUBLICAR",
+   "edad_scan_ms": 20.0,
+   "edad_reloj_ms": 1.0,
+   "comando_descartado": [
+    0.2,
+    0.0
+   ],
+   "ok": true
+  }
+ ],
+ "falla_reloj_congelado": {
+  "muestras": 539,
+  "aceptadas_antes": 43,
+  "aceptadas_en_ventana_tras_0_1_s": 0,
+  "rechazadas_en_ventana_tras_0_1_s": 155,
+  "aceptadas_tras_recuperar": 233,
+  "muestras_tras_recuperar": 233,
+  "ok": true
+ },
+ "barrido_aleatorio": {
+  "combinaciones": 5000,
+  "con_movimiento": 152,
+  "estados": {
+   "RELOJ_VENCIDO": 2854,
+   "DATOS_VENCIDOS": 1531,
+   "SEGUIR_REGRESION": 152,
+   "DATOS_VENCIDOS_AL_PUBLICAR": 18,
+   "RELOJ_VENCIDO_AL_PUBLICAR": 122,
+   "RELOJ_INCOHERENTE": 317,
+   "RELOJ_INCOHERENTE_AL_PUBLICAR": 6
+  },
+  "violaciones": [],
+  "n_violaciones": 0,
+  "ok": true
+ },
+ "rutas_de_publicacion": {
+  "llamadas": [
+   {
+    "funcion": "bucle_watchdog",
+    "linea": 215,
+    "llamada": "self.comando(0.0, 0.0)",
+    "siempre_cero": true
+   },
+   {
+    "funcion": "parar_por",
+    "linea": 221,
+    "llamada": "self.comando(0.0, 0.0)",
+    "siempre_cero": true
+   },
+   {
+    "funcion": "cb_scan",
+    "linea": 321,
+    "llamada": "self.comando(v, w)",
+    "siempre_cero": false
+   },
+   {
+    "funcion": "cerrar",
+    "linea": 330,
+    "llamada": "self.pub.publish(Twist())",
+    "siempre_cero": true
+   }
+  ],
+  "rutas_con_movimiento": [
+   {
+    "funcion": "cb_scan",
+    "linea": 321,
+    "llamada": "self.comando(v, w)",
+    "siempre_cero": false
+   }
+  ],
+  "ok": true
+ },
+ "todos_ok": true
+}

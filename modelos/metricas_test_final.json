@@ -1,0 +1,138 @@
+{
+  "filas": 16232,
+  "episodios": 84,
+  "episodios_por_modo": {
+    "aleatorio": 44,
+    "experto": 40
+  },
+  "clases": {
+    "libre": 12966,
+    "obstaculo_frontal": 1220,
+    "obstaculo_der": 1028,
+    "obstaculo_izq": 1018
+  },
+  "regresion": {
+    "v": {
+      "MSE": 0.0013617696701210009,
+      "RMSE": 0.03690216348835121,
+      "MAE": 0.022707622731014485,
+      "R2": 0.8736516198068938
+    },
+    "w": {
+      "MSE": 0.19399477471045276,
+      "RMSE": 0.4404483791665634,
+      "MAE": 0.2592027899566942,
+      "R2": 0.8426613397772582
+    }
+  },
+  "regresion_referencia_media_train": {
+    "v": {
+      "MSE": 0.011242620712121369,
+      "RMSE": 0.10603122517504629,
+      "MAE": 0.09657522463671407,
+      "R2": -0.04311833878322702
+    },
+    "w": {
+      "MSE": 1.233274898916076,
+      "RMSE": 1.1105291076401718,
+      "MAE": 0.870273140584132,
+      "R2": -0.0002425094769182845
+    }
+  },
+  "svm": {
+    "accuracy": 0.8952069985214391,
+    "precision_macro": 0.7924528396479495,
+    "recall_macro": 0.705490914170294,
+    "f1_macro": 0.7434021902646406,
+    "por_clase": {
+      "libre": {
+        "precision": 0.9248798521256931,
+        "recall": 0.9647539719265772,
+        "f1-score": 0.9443962100335963,
+        "support": 12966.0
+      },
+      "obstaculo_frontal": {
+        "precision": 0.8120300751879699,
+        "recall": 0.6196721311475409,
+        "f1-score": 0.702928870292887,
+        "support": 1220.0
+      },
+      "obstaculo_izq": {
+        "precision": 0.6638566912539515,
+        "recall": 0.618860510805501,
+        "f1-score": 0.6405693950177936,
+        "support": 1018.0
+      },
+      "obstaculo_der": {
+        "precision": 0.7690447400241838,
+        "recall": 0.6186770428015564,
+        "f1-score": 0.6857142857142857,
+        "support": 1028.0
+      },
+      "accuracy": 0.8952069985214391,
+      "macro avg": {
+        "precision": 0.7924528396479495,
+        "recall": 0.705490914170294,
+        "f1-score": 0.7434021902646406,
+        "support": 16232.0
+      },
+      "weighted avg": {
+        "precision": 0.8901585115101308,
+        "recall": 0.8952069985214391,
+        "f1-score": 0.8908100302424427,
+        "support": 16232.0
+      }
+    },
+    "matriz_confusion": {
+      "etiquetas": [
+        "libre",
+        "obstaculo_frontal",
+        "obstaculo_izq",
+        "obstaculo_der"
+      ],
+      "filas_real_columnas_pred": [
+        [
+          12509,
+          90,
+          271,
+          96
+        ],
+        [
+          391,
+          756,
+          22,
+          51
+        ],
+        [
+          317,
+          27,
+          630,
+          44
+        ],
+        [
+          308,
+          58,
+          26,
+          636
+        ]
+      ]
+    }
+  },
+  "regla_umbral": {
+    "f1_macro": 0.6476301150092172,
+    "precision_macro": 0.620410380503782
+  },
+  "archivos": [
+    "ep_s41.csv",
+    "ep_s42.csv",
+    "ep_s43.csv",
+    "ep_s44.csv",
+    "ep_s45.csv",
+    "ep_s46.csv"
+  ],
+  "sha256_modelos_evaluados": {
+    "regresion_vw.joblib": "3eedfe514a12c42445de2fadd2217d36686a20c61e252ab902c12f01fcd00d9d",
+    "svm_obstaculos.joblib": "91c662afc1d9ef1d964924559d48a5fbf80e27759103ddd9276d9ad83fa04611"
+  },
+  "nota": "Episodios nuevos (semillas 41-46) recolectados el 31/10/2026 tras congelar los modelos; evaluación única."
+}
